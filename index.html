@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>To-Do List</title>
+        <link rel="stylesheet" href="/css/style.css">
+        <script src="/js/script.js" defer></script>
+	</head>
+	<body>
+		
+		<main>
+			<section aria-label="To-Do List" class="card-container">
+				<header>
+					<h1>To-Do List</h1>
+				</header>
+				<form id="todo-form" aria-label="Add new task">
+					<label for="todo-input" class="visually-hidden">Add a new task</label>
+					<input type="text" id="todo-input" name="task" placeholder="Enter a task" required aria-required="true" autocomplete="off">
+					<button type="submit" id="add-task-btn" aria-label="Add task">Add</button>
+				</form>
+				<ul id="todo-list" aria-live="polite">
+					<!-- Tasks will appear here -->
+				</ul>
+			</section>
+		</main>
+	</body>
+</html>
