@@ -140,6 +140,7 @@ header h1 {
 	.card-container {
 		padding: 1rem 0.5rem;
 		max-width: 98vw;
+        margin: 0 auto;
 	}
 	header h1 {
 		font-size: 1.3rem;
